@@ -9,6 +9,7 @@ H="$(cd "$(dirname "$0")" && pwd)"; B="${MC_BASE:-/opt/minecraft}"; P="$B/server
 [ -d "$D" ] || { echo "치장 플러그인이 아직 없어요"; exit 1; }
 ver() { python3 -c 'import sys,zipfile,re; print(re.search(r"(?m)^version:\s*(\S+)",zipfile.ZipFile(sys.argv[1]).read("plugin.yml").decode()).group(1))' "$1" 2>/dev/null || echo "없음"; }
 NEW=(); MOD=(); for f in "$H"/cosmetics/*.zip; do n="$(basename "$f")"; if [ ! -f "$D/$n" ]; then NEW+=("$n"); elif ! cmp -s "$f" "$D/$n"; then MOD+=("$n"); fi; done
+python3 -c 'import sys,zipfile; n=zipfile.ZipFile(sys.argv[1]).namelist(); sys.exit(not("style/StylePlugin.class" in n and "plugin.yml" in n))' "$H/spawnstyle.jar" || { echo "플러그인 파일이 온전하지 않아요. 멈출게요."; exit 1; }
 VO="$(ver "$P/spawnstyle.jar")"; VN="$(ver "$H/spawnstyle.jar")"
 echo "플러그인: 서버 $VO, 새 파일 $VN"; echo "새로 넣을 것 ${#NEW[@]}개: ${NEW[*]:-}"; echo "바뀐 것 ${#MOD[@]}개: ${MOD[*]:-}"
 SH="$P/EconomyShopGUI"; HT="$P/Essentials/help.txt"; SC=; HC=
