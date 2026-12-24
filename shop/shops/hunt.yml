@@ -1,0 +1,87 @@
+pages:
+  page1:
+    items:
+      rotten_flesh:
+        material: ROTTEN_FLESH
+        sell: 1.72
+      bone:
+        material: BONE
+        sell: 2.3
+      string:
+        material: STRING
+        sell: 2.3
+      spider_eye:
+        material: SPIDER_EYE
+        sell: 3.45
+      gunpowder:
+        material: GUNPOWDER
+        sell: 6.9
+      slime_ball:
+        material: SLIME_BALL
+        sell: 4.6
+      slime_block:
+        material: SLIME_BLOCK
+        sell: 41.4
+      ender_pearl:
+        material: ENDER_PEARL
+        sell: 6.9
+      phantom_membrane:
+        material: PHANTOM_MEMBRANE
+        sell: 20
+      breeze_rod:
+        material: BREEZE_ROD
+        sell: 30
+      feather:
+        material: FEATHER
+        sell: 2.5
+      leather:
+        material: LEATHER
+        sell: 10
+      rabbit_hide:
+        material: RABBIT_HIDE
+        sell: 5
+      rabbit_foot:
+        material: RABBIT_FOOT
+        sell: 37.5
+      armadillo_scute:
+        material: ARMADILLO_SCUTE
+        sell: 20
+      turtle_scute:
+        material: TURTLE_SCUTE
+        sell: 37.5
+      white_wool:
+        material: WHITE_WOOL
+        sell: 5
+      black_wool:
+        material: BLACK_WOOL
+        sell: 5
+      gray_wool:
+        material: GRAY_WOOL
+        sell: 5
+      light_gray_wool:
+        material: LIGHT_GRAY_WOOL
+        sell: 5
+      brown_wool:
+        material: BROWN_WOOL
+        sell: 5
+      beef:
+        material: BEEF
+        sell: 3.75
+      porkchop:
+        material: PORKCHOP
+        sell: 3.75
+      mutton:
+        material: MUTTON
+        sell: 3.75
+      chicken:
+        material: CHICKEN
+        sell: 2.5
+      rabbit:
+        material: RABBIT
+        sell: 5
+      totem_of_undying:
+        material: TOTEM_OF_UNDYING
+        sell: 57.5
+      heavy_core:
+        material: HEAVY_CORE
+        sell: 1380

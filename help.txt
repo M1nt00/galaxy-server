@@ -1,0 +1,27 @@
+&6[ 이동, 채팅 ]
+&e/spawn &7스폰으로 가기
+&e/sethome &7집 저장   &e/home &7집으로   &e/delhome &7집 삭제
+&e/tpa 닉네임 &7친구한테 가기
+&e/tpahere 닉네임 &7친구 부르기
+&e/tpaccept &7수락   &e/tpdeny &7거절
+&e/warp &7워프 목록 보기
+&e/msg 닉네임 할말 &7귓속말   &e/afk &7잠수 표시
+&a돈, 치장은 /help 2   땅 보호는 /help 3
+&6[ 돈, 치장 ]
+&e/shop &7모은 아이템 팔아서 돈 벌기
+&e/style &7치장 상인 (치장, 펫, 집/창고 늘리기, 땅 보호)
+&e/창고 &7개인 창고 열기   &e/land &7땅 보호 블록 사기
+&e/balance &7내 돈 보기   &e/balancetop &7부자 순위
+&e/pay 닉네임 금액 &7친구한테 돈 보내기
+&e/skin &7무기, 도구 스킨 고르기
+&e/box &7랜덤박스   &b귀환서&7: 우클릭하면 죽은 자리로
+&a땅 보호하는 법은 /help 3
+&6[ 땅 보호 ]
+&e금 삽&7으로 대각선 두 모서리 우클릭하면 내 땅
+&e막대기&7로 땅을 우클릭하면 누구 땅인지 보기
+&e/trust 닉네임 &7같이 쓰기   &e/untrust 닉네임 &7취소
+&e/containertrust 닉네임 &7상자까지만 허용
+&e/accesstrust 닉네임 &7문, 버튼, 침대만 허용
+&e/trustlist &7허용한 사람   &e/claimslist &7내 땅 목록
+&e/abandonclaim &7서 있는 땅 보호 풀기
+&e/land &7보호할 수 있는 칸이 모자라면 돈으로 사기

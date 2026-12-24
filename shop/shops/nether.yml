@@ -1,0 +1,84 @@
+pages:
+  page1:
+    items:
+      blaze_rod:
+        material: BLAZE_ROD
+        sell: 10.35
+      ghast_tear:
+        material: GHAST_TEAR
+        sell: 62.5
+      magma_cream:
+        material: MAGMA_CREAM
+        sell: 4.6
+      glowstone_dust:
+        material: GLOWSTONE_DUST
+        sell: 2.88
+      glowstone:
+        material: GLOWSTONE
+        sell: 11.5
+      ancient_debris:
+        material: ANCIENT_DEBRIS
+        sell: 690
+      netherite_scrap:
+        material: NETHERITE_SCRAP
+        sell: 690
+      wither_skeleton_skull:
+        material: WITHER_SKELETON_SKULL
+        sell: 258.75
+      nether_star:
+        material: NETHER_STAR
+        sell: 2300
+      soul_sand:
+        material: SOUL_SAND
+        sell: 1.25
+      soul_soil:
+        material: SOUL_SOIL
+        sell: 1
+      basalt:
+        material: BASALT
+        sell: 0.34
+      blackstone:
+        material: BLACKSTONE
+        sell: 0.75
+      gilded_blackstone:
+        material: GILDED_BLACKSTONE
+        sell: 15
+      magma_block:
+        material: MAGMA_BLOCK
+        sell: 2
+      crying_obsidian:
+        material: CRYING_OBSIDIAN
+        sell: 10
+      crimson_fungus:
+        material: CRIMSON_FUNGUS
+        sell: 2.5
+      warped_fungus:
+        material: WARPED_FUNGUS
+        sell: 2.5
+      shroomlight:
+        material: SHROOMLIGHT
+        sell: 7.5
+      weeping_vines:
+        material: WEEPING_VINES
+        sell: 0.75
+      twisting_vines:
+        material: TWISTING_VINES
+        sell: 0.75
+      wither_rose:
+        material: WITHER_ROSE
+        sell: 6.9
+      end_stone:
+        material: END_STONE
+        sell: 0.5
+      chorus_fruit:
+        material: CHORUS_FRUIT
+        sell: 3.45
+      chorus_flower:
+        material: CHORUS_FLOWER
+        sell: 9.2
+      shulker_shell:
+        material: SHULKER_SHELL
+        sell: 28.75
+      dragon_breath:
+        material: DRAGON_BREATH
+        sell: 12.5

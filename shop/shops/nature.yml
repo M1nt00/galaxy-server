@@ -1,0 +1,87 @@
+pages:
+  page1:
+    items:
+      dandelion:
+        material: DANDELION
+        sell: 0.8
+      poppy:
+        material: POPPY
+        sell: 0.8
+      blue_orchid:
+        material: BLUE_ORCHID
+        sell: 0.8
+      allium:
+        material: ALLIUM
+        sell: 0.8
+      azure_bluet:
+        material: AZURE_BLUET
+        sell: 0.8
+      red_tulip:
+        material: RED_TULIP
+        sell: 0.8
+      orange_tulip:
+        material: ORANGE_TULIP
+        sell: 0.8
+      white_tulip:
+        material: WHITE_TULIP
+        sell: 0.8
+      pink_tulip:
+        material: PINK_TULIP
+        sell: 0.8
+      oxeye_daisy:
+        material: OXEYE_DAISY
+        sell: 0.8
+      cornflower:
+        material: CORNFLOWER
+        sell: 0.8
+      lily_of_the_valley:
+        material: LILY_OF_THE_VALLEY
+        sell: 0.8
+      closed_eyeblossom:
+        material: CLOSED_EYEBLOSSOM
+        sell: 2.5
+      open_eyeblossom:
+        material: OPEN_EYEBLOSSOM
+        sell: 2.5
+      sunflower:
+        material: SUNFLOWER
+        sell: 0.57
+      lilac:
+        material: LILAC
+        sell: 0.57
+      rose_bush:
+        material: ROSE_BUSH
+        sell: 0.57
+      peony:
+        material: PEONY
+        sell: 0.57
+      pink_petals:
+        material: PINK_PETALS
+        sell: 0.34
+      wildflowers:
+        material: WILDFLOWERS
+        sell: 0.34
+      vine:
+        material: VINE
+        sell: 0.75
+      glow_lichen:
+        material: GLOW_LICHEN
+        sell: 1.25
+      moss_block:
+        material: MOSS_BLOCK
+        sell: 0.46
+      pale_moss_block:
+        material: PALE_MOSS_BLOCK
+        sell: 0.46
+      big_dripleaf:
+        material: BIG_DRIPLEAF
+        sell: 2.5
+      spore_blossom:
+        material: SPORE_BLOSSOM
+        sell: 10
+      azalea:
+        material: AZALEA
+        sell: 1.25
+      flowering_azalea:
+        material: FLOWERING_AZALEA
+        sell: 2

@@ -1,0 +1,18 @@
+enable: true
+title: '&c&l전리품'
+slot: 15
+item:
+  displayname: '&c&l전리품'
+  material: BONE
+  lore:
+  - '&7모은 걸 팔아서 돈을 벌어요'
+fill-item:
+  material: LIGHT_GRAY_STAINED_GLASS_PANE
+  displayname: ' '
+item-layout:
+- 0 0 0 0 0 0 0 0 0
+- 0 1 1 1 1 1 1 1 0
+- 0 1 1 1 1 1 1 1 0
+- 0 1 1 1 1 1 1 1 0
+- 0 1 1 1 1 1 1 1 0
+- 0 0 0 0 0 0 0 0 0

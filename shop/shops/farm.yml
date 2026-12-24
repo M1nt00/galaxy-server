@@ -1,0 +1,87 @@
+pages:
+  page1:
+    items:
+      wheat:
+        material: WHEAT
+        sell: 5
+      hay_block:
+        material: HAY_BLOCK
+        sell: 45
+      carrot:
+        material: CARROT
+        sell: 3.75
+      potato:
+        material: POTATO
+        sell: 3.75
+      beetroot:
+        material: BEETROOT
+        sell: 6.25
+      pumpkin:
+        material: PUMPKIN
+        sell: 2.3
+      melon_slice:
+        material: MELON_SLICE
+        sell: 0.46
+      melon:
+        material: MELON
+        sell: 4.14
+      sugar_cane:
+        material: SUGAR_CANE
+        sell: 0.8
+      cactus:
+        material: CACTUS
+        sell: 0.57
+      cocoa_beans:
+        material: COCOA_BEANS
+        sell: 2.88
+      nether_wart:
+        material: NETHER_WART
+        sell: 3.45
+      nether_wart_block:
+        material: NETHER_WART_BLOCK
+        sell: 31.05
+      kelp:
+        material: KELP
+        sell: 0.46
+      dried_kelp_block:
+        material: DRIED_KELP_BLOCK
+        sell: 4.14
+      bamboo:
+        material: BAMBOO
+        sell: 0.34
+      sweet_berries:
+        material: SWEET_BERRIES
+        sell: 2.5
+      glow_berries:
+        material: GLOW_BERRIES
+        sell: 2.5
+      apple:
+        material: APPLE
+        sell: 2.3
+      brown_mushroom:
+        material: BROWN_MUSHROOM
+        sell: 3.75
+      red_mushroom:
+        material: RED_MUSHROOM
+        sell: 3.75
+      honeycomb:
+        material: HONEYCOMB
+        sell: 5.75
+      honey_bottle:
+        material: HONEY_BOTTLE
+        sell: 5.75
+      egg:
+        material: EGG
+        sell: 1.72
+      blue_egg:
+        material: BLUE_EGG
+        sell: 1.72
+      brown_egg:
+        material: BROWN_EGG
+        sell: 1.72
+      torchflower:
+        material: TORCHFLOWER
+        sell: 10
+      pitcher_plant:
+        material: PITCHER_PLANT
+        sell: 10

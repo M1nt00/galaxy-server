@@ -1,0 +1,18 @@
+enable: true
+title: '&5&l네더, 엔드'
+slot: 35
+item:
+  displayname: '&5&l네더, 엔드'
+  material: BLAZE_ROD
+  lore:
+  - '&7모은 걸 팔아서 돈을 벌어요'
+fill-item:
+  material: LIGHT_GRAY_STAINED_GLASS_PANE
+  displayname: ' '
+item-layout:
+- 0 0 0 0 0 0 0 0 0
+- 0 1 1 1 1 1 1 1 0
+- 0 1 1 1 1 1 1 1 0
+- 0 1 1 1 1 1 1 1 0
+- 0 1 1 1 1 1 1 1 0
+- 0 0 0 0 0 0 0 0 0

@@ -1,0 +1,18 @@
+enable: true
+title: '&6&l나무'
+slot: 29
+item:
+  displayname: '&6&l나무'
+  material: OAK_LOG
+  lore:
+  - '&7모은 걸 팔아서 돈을 벌어요'
+fill-item:
+  material: LIGHT_GRAY_STAINED_GLASS_PANE
+  displayname: ' '
+item-layout:
+- 0 0 0 0 0 0 0 0 0
+- 0 1 1 1 1 1 1 1 0
+- 0 1 1 1 1 1 1 1 0
+- 0 1 1 1 1 1 1 1 0
+- 0 1 1 1 1 1 1 1 0
+- 0 0 0 0 0 0 0 0 0

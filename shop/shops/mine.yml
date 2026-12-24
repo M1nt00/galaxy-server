@@ -1,0 +1,84 @@
+pages:
+  page1:
+    items:
+      coal:
+        material: COAL
+        sell: 7.5
+      coal_block:
+        material: COAL_BLOCK
+        sell: 67.5
+      raw_copper:
+        material: RAW_COPPER
+        sell: 5
+      raw_copper_block:
+        material: RAW_COPPER_BLOCK
+        sell: 45
+      copper_ingot:
+        material: COPPER_INGOT
+        sell: 2.3
+      copper_block:
+        material: COPPER_BLOCK
+        sell: 20.7
+      raw_iron:
+        material: RAW_IRON
+        sell: 17.5
+      raw_iron_block:
+        material: RAW_IRON_BLOCK
+        sell: 157.5
+      iron_ingot:
+        material: IRON_INGOT
+        sell: 5.75
+      iron_block:
+        material: IRON_BLOCK
+        sell: 51.75
+      raw_gold:
+        material: RAW_GOLD
+        sell: 25
+      raw_gold_block:
+        material: RAW_GOLD_BLOCK
+        sell: 225
+      gold_ingot:
+        material: GOLD_INGOT
+        sell: 6.9
+      gold_block:
+        material: GOLD_BLOCK
+        sell: 62.1
+      redstone:
+        material: REDSTONE
+        sell: 2.88
+      redstone_block:
+        material: REDSTONE_BLOCK
+        sell: 25.87
+      lapis_lazuli:
+        material: LAPIS_LAZULI
+        sell: 5
+      lapis_block:
+        material: LAPIS_BLOCK
+        sell: 45
+      diamond:
+        material: DIAMOND
+        sell: 200
+      diamond_block:
+        material: DIAMOND_BLOCK
+        sell: 1800
+      emerald:
+        material: EMERALD
+        sell: 9.2
+      emerald_block:
+        material: EMERALD_BLOCK
+        sell: 82.8
+      amethyst_shard:
+        material: AMETHYST_SHARD
+        sell: 5
+      amethyst_block:
+        material: AMETHYST_BLOCK
+        sell: 20
+      quartz:
+        material: QUARTZ
+        sell: 5
+      flint:
+        material: FLINT
+        sell: 2
+      echo_shard:
+        material: ECHO_SHARD
+        sell: 100

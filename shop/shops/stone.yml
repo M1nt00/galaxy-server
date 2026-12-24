@@ -1,0 +1,84 @@
+pages:
+  page1:
+    items:
+      cobblestone:
+        material: COBBLESTONE
+        sell: 0.34
+      stone:
+        material: STONE
+        sell: 0.46
+      cobbled_deepslate:
+        material: COBBLED_DEEPSLATE
+        sell: 0.75
+      deepslate:
+        material: DEEPSLATE
+        sell: 1
+      granite:
+        material: GRANITE
+        sell: 0.75
+      diorite:
+        material: DIORITE
+        sell: 0.75
+      andesite:
+        material: ANDESITE
+        sell: 0.75
+      tuff:
+        material: TUFF
+        sell: 0.75
+      calcite:
+        material: CALCITE
+        sell: 1.5
+      dripstone_block:
+        material: DRIPSTONE_BLOCK
+        sell: 1
+      pointed_dripstone:
+        material: POINTED_DRIPSTONE
+        sell: 0.25
+      smooth_basalt:
+        material: SMOOTH_BASALT
+        sell: 0.57
+      dirt:
+        material: DIRT
+        sell: 0.25
+      grass_block:
+        material: GRASS_BLOCK
+        sell: 0.75
+      podzol:
+        material: PODZOL
+        sell: 1
+      mycelium:
+        material: MYCELIUM
+        sell: 1.25
+      mud:
+        material: MUD
+        sell: 0.5
+      sand:
+        material: SAND
+        sell: 1
+      red_sand:
+        material: RED_SAND
+        sell: 1.25
+      gravel:
+        material: GRAVEL
+        sell: 0.75
+      clay_ball:
+        material: CLAY_BALL
+        sell: 1.5
+      terracotta:
+        material: TERRACOTTA
+        sell: 2.5
+      snow_block:
+        material: SNOW_BLOCK
+        sell: 0.34
+      ice:
+        material: ICE
+        sell: 0.8
+      packed_ice:
+        material: PACKED_ICE
+        sell: 7.24
+      blue_ice:
+        material: BLUE_ICE
+        sell: 64.4
+      obsidian:
+        material: OBSIDIAN
+        sell: 5

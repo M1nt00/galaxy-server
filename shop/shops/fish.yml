@@ -1,0 +1,78 @@
+pages:
+  page1:
+    items:
+      cod:
+        material: COD
+        sell: 7.5
+      salmon:
+        material: SALMON
+        sell: 10
+      pufferfish:
+        material: PUFFERFISH
+        sell: 25
+      tropical_fish:
+        material: TROPICAL_FISH
+        sell: 30
+      nautilus_shell:
+        material: NAUTILUS_SHELL
+        sell: 100
+      heart_of_the_sea:
+        material: HEART_OF_THE_SEA
+        sell: 375
+      ink_sac:
+        material: INK_SAC
+        sell: 5
+      glow_ink_sac:
+        material: GLOW_INK_SAC
+        sell: 7.5
+      prismarine_shard:
+        material: PRISMARINE_SHARD
+        sell: 3.45
+      prismarine_crystals:
+        material: PRISMARINE_CRYSTALS
+        sell: 4.6
+      wet_sponge:
+        material: WET_SPONGE
+        sell: 50
+      sponge:
+        material: SPONGE
+        sell: 50
+      seagrass:
+        material: SEAGRASS
+        sell: 0.5
+      sea_pickle:
+        material: SEA_PICKLE
+        sell: 2.5
+      lily_pad:
+        material: LILY_PAD
+        sell: 2.5
+      tube_coral:
+        material: TUBE_CORAL
+        sell: 5
+      brain_coral:
+        material: BRAIN_CORAL
+        sell: 5
+      bubble_coral:
+        material: BUBBLE_CORAL
+        sell: 5
+      fire_coral:
+        material: FIRE_CORAL
+        sell: 5
+      horn_coral:
+        material: HORN_CORAL
+        sell: 5
+      tube_coral_block:
+        material: TUBE_CORAL_BLOCK
+        sell: 7.5
+      brain_coral_block:
+        material: BRAIN_CORAL_BLOCK
+        sell: 7.5
+      bubble_coral_block:
+        material: BUBBLE_CORAL_BLOCK
+        sell: 7.5
+      fire_coral_block:
+        material: FIRE_CORAL_BLOCK
+        sell: 7.5
+      horn_coral_block:
+        material: HORN_CORAL_BLOCK
+        sell: 7.5

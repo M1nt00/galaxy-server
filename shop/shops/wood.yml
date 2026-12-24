@@ -1,0 +1,78 @@
+pages:
+  page1:
+    items:
+      oak_log:
+        material: OAK_LOG
+        sell: 3.75
+      spruce_log:
+        material: SPRUCE_LOG
+        sell: 3.75
+      birch_log:
+        material: BIRCH_LOG
+        sell: 3.75
+      jungle_log:
+        material: JUNGLE_LOG
+        sell: 3.75
+      acacia_log:
+        material: ACACIA_LOG
+        sell: 3.75
+      dark_oak_log:
+        material: DARK_OAK_LOG
+        sell: 3.75
+      mangrove_log:
+        material: MANGROVE_LOG
+        sell: 3.75
+      cherry_log:
+        material: CHERRY_LOG
+        sell: 3.75
+      pale_oak_log:
+        material: PALE_OAK_LOG
+        sell: 3.75
+      crimson_stem:
+        material: CRIMSON_STEM
+        sell: 3.75
+      warped_stem:
+        material: WARPED_STEM
+        sell: 3.75
+      oak_sapling:
+        material: OAK_SAPLING
+        sell: 1.25
+      spruce_sapling:
+        material: SPRUCE_SAPLING
+        sell: 1.25
+      birch_sapling:
+        material: BIRCH_SAPLING
+        sell: 1.25
+      jungle_sapling:
+        material: JUNGLE_SAPLING
+        sell: 1.25
+      acacia_sapling:
+        material: ACACIA_SAPLING
+        sell: 1.25
+      dark_oak_sapling:
+        material: DARK_OAK_SAPLING
+        sell: 1.25
+      cherry_sapling:
+        material: CHERRY_SAPLING
+        sell: 1.25
+      pale_oak_sapling:
+        material: PALE_OAK_SAPLING
+        sell: 1.25
+      mangrove_propagule:
+        material: MANGROVE_PROPAGULE
+        sell: 1.25
+      mangrove_roots:
+        material: MANGROVE_ROOTS
+        sell: 2
+      charcoal:
+        material: CHARCOAL
+        sell: 2.5
+      resin_clump:
+        material: RESIN_CLUMP
+        sell: 5
+      resin_block:
+        material: RESIN_BLOCK
+        sell: 45
+      creaking_heart:
+        material: CREAKING_HEART
+        sell: 37.5
