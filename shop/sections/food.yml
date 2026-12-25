@@ -1,0 +1,19 @@
+enable: true
+hidden: true
+title: '&6&l음식 상인'
+slot: 49
+item:
+  displayname: '&6&l음식'
+  material: BREAD
+  lore:
+  - '&7기본 음식이랑 씨앗을 팔아요'
+fill-item:
+  material: LIGHT_GRAY_STAINED_GLASS_PANE
+  displayname: ' '
+item-layout:
+- 0 0 0 0 0 0 0 0 0
+- 0 0 0 0 0 0 0 0 0
+- 0 0 1 1 1 1 1 0 0
+- 0 0 0 0 0 0 0 0 0
+- 0 0 0 0 0 0 0 0 0
+- 0 0 0 0 0 0 0 0 0

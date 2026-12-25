@@ -31,6 +31,7 @@ restart)
   install -m 644 "$H/spawnstyle.jar" "$P/spawnstyle.jar"; ! id minecraft &>/dev/null || chown minecraft:minecraft "$P/spawnstyle.jar"; put
   if [ -n "$SC" ]; then rm -rf "$SH/shops" "$SH/sections"; cp -r "$H/shop/shops" "$H/shop/sections" "$SH/"; ! id minecraft &>/dev/null || chown -R minecraft:minecraft "$SH"; fi
   if [ -n "$HC" ]; then cp "$H/help.txt" "$HT"; ! id minecraft &>/dev/null || chown minecraft:minecraft "$HT"; fi
+  if [ -f "$H/settings.py" ]; then python3 "$H/settings.py" "$B/server" "$O" || echo "추가 설정은 못 바꿨어요 (나머지는 그대로 진행)"; fi
   trap - EXIT; since=$(date '+%Y-%m-%d %H:%M:%S'); systemctl start minecraft; echo "서버 켜는 중 (1~2분)"; ok=
   for i in $(seq 1 "${WAIT:-60}"); do if log | grep '준비 완료' >/dev/null; then ok=1; break; fi; sleep "${REST:-5}"; done
   [ -n "$ok" ] || { echo "5분 안에 준비가 안 됐어요:"; log | tail -15; exit 1; }

@@ -1,0 +1,18 @@
+pages:
+  page1:
+    items:
+      bread:
+        material: BREAD
+        buy: 20
+      baked_potato:
+        material: BAKED_POTATO
+        buy: 15
+      wheat_seeds:
+        material: WHEAT_SEEDS
+        buy: 5
+      carrot:
+        material: CARROT
+        buy: 10
+      potato:
+        material: POTATO
+        buy: 10
