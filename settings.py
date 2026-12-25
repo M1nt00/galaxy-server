@@ -11,10 +11,10 @@ def write(path, text):
 p = srv + '/bukkit.yml'
 if os.path.exists(p):
     t = open(p, encoding='utf-8').read()
-    for k, v in (('animals', 20), ('animal-spawns', 200)):
+    for k, v in (('animals', 15), ('animal-spawns', 300)):
         t, n = re.subn(r'(?m)^(  %s: )\d+$' % k, r'\g<1>%d' % v, t)
         if n != 1: sys.exit('bukkit.yml에 %s 줄이 %d개예요' % (k, n))
-    if yaml.safe_load(t)['spawn-limits']['animals'] != 20: sys.exit('bukkit.yml 확인 실패')
+    if yaml.safe_load(t)['spawn-limits']['animals'] != 15: sys.exit('bukkit.yml 확인 실패')
     write(p, t)
 # 1층 조리대 뒤의 음식 상인
 p = srv + '/plugins/FancyNpcs/npcs.yml'
