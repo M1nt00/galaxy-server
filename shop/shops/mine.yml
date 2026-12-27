@@ -72,7 +72,7 @@ pages:
         sell: 5
       amethyst_block:
         material: AMETHYST_BLOCK
-        sell: 20
+        sell: 5
       quartz:
         material: QUARTZ
         sell: 5

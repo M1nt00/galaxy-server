@@ -16,6 +16,16 @@ if os.path.exists(p):
         if n != 1: sys.exit('bukkit.yml에 %s 줄이 %d개예요' % (k, n))
     if yaml.safe_load(t)['spawn-limits']['animals'] != 15: sys.exit('bukkit.yml 확인 실패')
     write(p, t)
+# 엑스레이 방지: 땅속에 묻혀 안 보이는 광석을 돌로 바꿔서 보냄. 공기에 드러난 건 그대로 보임
+p = srv + '/config/paper-world-defaults.yml'
+if os.path.exists(p):
+    t = open(p, encoding='utf-8').read(); m = re.search(r'(?m)^( +)anti-xray:\n(?:\1 +.*\n)+', t)
+    if not m: sys.exit('엑스레이 방지 설정 자리를 못 찾았어요')
+    b, n = re.subn(r'(?m)^( +enabled: )\w+$', r'\g<1>true', m[0], count=1); b, k = re.subn(r'(?m)^( +engine-mode: )\d+$', r'\g<1>1', b, count=1)
+    if 'ancient_debris' not in b: b = re.sub(r'(?m)^( +hidden-blocks:\n)( *)- ', r'\1\2- ancient_debris\n\2- ', b, count=1)
+    t = t[:m.start()] + b + t[m.end():]; x = yaml.safe_load(t)['anticheat']['anti-xray']
+    if n != 1 or k != 1 or x['enabled'] is not True or x['engine-mode'] != 1 or not {'ancient_debris', 'diamond_ore', 'deepslate_diamond_ore'} <= set(x['hidden-blocks']): sys.exit('엑스레이 방지 설정 확인 실패')
+    write(p, t)
 # 1층 조리대 뒤의 음식 상인
 p = srv + '/plugins/FancyNpcs/npcs.yml'
 if os.path.exists(p):

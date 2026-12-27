@@ -5,7 +5,7 @@ S = sys.argv[1]; who = sys.argv[2] if len(sys.argv) > 2 else None
 names = {u['uuid']: u['name'] for u in json.load(open(S + '/usercache.json'))}
 def find(kind): return {os.path.basename(p)[:-5]: p for p in glob.glob(S + '/world/**/' + kind + '/*.json', recursive=True)}
 st, ad = find('stats'), find('advancements')
-sty = yaml.safe_load(open(S + '/plugins/SpawnStyle/data.yml', encoding='utf-8')) if os.path.exists(S + '/plugins/SpawnStyle/data.yml') else {}
+sty = yaml.safe_load(open(S + '/plugins/SpawnStyle/players.yml', encoding='utf-8')) if os.path.exists(S + '/plugins/SpawnStyle/players.yml') else {}
 def money(u):
     try: return float(yaml.safe_load(open(f'{S}/plugins/Essentials/userdata/{u}.yml', encoding='utf-8')).get('money', 0))
     except Exception: return 0
