@@ -18,10 +18,10 @@ pages:
         sell: 6.9
       slime_ball:
         material: SLIME_BALL
-        sell: 4.6
+        sell: 2
       slime_block:
         material: SLIME_BLOCK
-        sell: 41.4
+        sell: 18
       ender_pearl:
         material: ENDER_PEARL
         sell: 6.9
